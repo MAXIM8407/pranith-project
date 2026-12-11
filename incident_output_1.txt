@@ -1,0 +1,60 @@
+DIGITAL FORENSICS CASE SEVERITY SORTER
+======================================
+
+Incident 1
+Description: Database has been stolen
+Severity: CRITICAL
+
+Similar historical incidents:
+- Company database stolen by attacker (critical, 22.98% similarity)
+- A computer experienced a temporary storage warning (low, 0.00% similarity)
+- A software application required restarting (low, 0.00% similarity)
+- Printer stopped working (low, 0.00% similarity)
+- An employee reported a slow internet connection (low, 0.00% similarity)
+--------------------------------------
+Incident 2
+Description: Malware has been installed on the computers
+Severity: HIGH
+
+Similar historical incidents:
+- Malware infected company computer (high, 8.35% similarity)
+- A keylogger was discovered on a company device (high, 5.70% similarity)
+- An unknown device attempted to connect to the company network (medium, 5.65% similarity)
+- A trojan was discovered on an employee computer (high, 5.57% similarity)
+- Spyware was detected on a corporate laptop (high, 5.34% similarity)
+--------------------------------------
+Incident 3
+Description: suspicious network activity
+Severity: MEDIUM
+
+Similar historical incidents:
+- Suspicious network activity detected (medium, 81.10% similarity)
+- Suspicious administrator activity was confirmed as unauthorised (high, 18.94% similarity)
+- Suspicious email received by employee (medium, 10.40% similarity)
+- An employee received a suspicious phishing email (medium, 9.79% similarity)
+- An unknown device attempted to connect to the company network (medium, 8.85% similarity)
+--------------------------------------
+Incident 4
+Description: The computer ran into an unexpected error
+Severity: MEDIUM
+
+Similar historical incidents:
+- An employee reported an unexpected password reset notification (medium, 16.88% similarity)
+- An employee received an unexpected request for confidential information (medium, 16.26% similarity)
+- An unknown device attempted to connect to the company network (medium, 8.09% similarity)
+- A trojan was discovered on an employee computer (high, 7.48% similarity)
+- Malware infected company computer (high, 5.91% similarity)
+--------------------------------------
+Incident 5
+Description: A printer has stopped working
+Severity: LOW
+
+Similar historical incidents:
+- Printer stopped working (low, 62.74% similarity)
+- A computer experienced a temporary storage warning (low, 0.00% similarity)
+- A software application required restarting (low, 0.00% similarity)
+- An employee reported a slow internet connection (low, 0.00% similarity)
+- Routine computer maintenance required (low, 0.00% similarity)
+--------------------------------------
+
+Total incidents detected: 5

@@ -1,0 +1,60 @@
+DIGITAL FORENSICS CASE SEVERITY SORTER
+======================================
+
+Incident 1
+Description: Files encrypted by ransomware
+Severity: CRITICAL
+
+Similar historical incidents:
+- Ransomware encrypted company files (critical, 40.74% similarity)
+- Suspicious email received by employee (medium, 9.00% similarity)
+- Company database stolen by attacker (critical, 8.59% similarity)
+- A possible malware download was blocked by antivirus software (medium, 6.47% similarity)
+- A computer experienced a temporary storage warning (low, 0.00% similarity)
+--------------------------------------
+Incident 2
+Description: Unauthorised access to systems
+Severity: HIGH
+
+Similar historical incidents:
+- Unauthorised access to company servers (high, 54.98% similarity)
+- An attacker maintained unauthorised access to critical infrastructure (critical, 41.06% similarity)
+- Severe failure of computer systems (critical, 12.69% similarity)
+- An unknown device attempted to connect to the company network (medium, 11.34% similarity)
+- Suspicious administrator activity was confirmed as unauthorised (high, 7.77% similarity)
+--------------------------------------
+Incident 3
+Description: Suspicious activity on the network
+Severity: MEDIUM
+
+Similar historical incidents:
+- Suspicious network activity detected (medium, 29.03% similarity)
+- An unknown device attempted to connect to the company network (medium, 13.48% similarity)
+- Suspicious administrator activity was confirmed as unauthorised (high, 13.09% similarity)
+- A keylogger was discovered on a company device (high, 7.35% similarity)
+- Suspicious email received by employee (medium, 7.19% similarity)
+--------------------------------------
+Incident 4
+Description: An application encountered an error
+Severity: MEDIUM
+
+Similar historical incidents:
+- An employee downloaded an infected attachment (high, 13.90% similarity)
+- An unknown application attempted to request elevated permissions (medium, 12.60% similarity)
+- An employee reported an unexpected password reset notification (medium, 11.79% similarity)
+- An employee received an unexpected request for confidential information (medium, 11.36% similarity)
+- A software application required restarting (low, 9.71% similarity)
+--------------------------------------
+Incident 5
+Description: Printer stopped working
+Severity: LOW
+
+Similar historical incidents:
+- Printer stopped working (low, 100.00% similarity)
+- A computer experienced a temporary storage warning (low, 0.00% similarity)
+- A software application required restarting (low, 0.00% similarity)
+- An employee reported a slow internet connection (low, 0.00% similarity)
+- Routine computer maintenance required (low, 0.00% similarity)
+--------------------------------------
+
+Total incidents detected: 5

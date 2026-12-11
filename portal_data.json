@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "next_number": 6,
+  "accounts": [
+    {
+      "username": "admin",
+      "full_name": "Mathew johnson",
+      "role": "admin",
+      "salt": "3d879f6ec98f0ae6acacc19040192d01",
+      "pw_hash": "04b106d22913e2f17e8f274707a78af96491ad55f237121f43d60f433281309d"
+    },
+    {
+      "username": "expert1",
+      "full_name": "Erin heron",
+      "role": "expert",
+      "salt": "02244877c9c3293207c2eab798f9ebea",
+      "pw_hash": "06c94967bfdbb53175653d3a1953dba8737c26e7515b03b4e64bb227d21172b9"
+    },
+    {
+      "username": "expert2",
+      "full_name": "Eli pilkington",
+      "role": "expert",
+      "salt": "552d6840846f8394e621e50ccd340282",
+      "pw_hash": "8c296d1c0e4ddd3271477a9fbe8ba2cc794de52ce66dab7c3d06853ff2c491bb"
+    },
+    {
+      "username": "user1",
+      "full_name": "Mary yates",
+      "role": "user",
+      "salt": "04f9178962d18a086318f7bc5a26bc12",
+      "pw_hash": "fa18595940d8b5bff297e3379c523badc231b01cfccca3188faf7fa90f0a8ded"
+    },
+    {
+      "username": "user2",
+      "full_name": "henry vesma",
+      "role": "user",
+      "salt": "77e954a6e2c5c724959816289f87e939",
+      "pw_hash": "8565a8a2ca019b7584060457831fdf9abb38566f6003437e1f4ad04faca92ac3"
+    }
+  ],
+  "cases": [
+    {
+      "ref": "DF-0001",
+      "number": 1,
+      "client": "Mary yates",
+      "description": "Suspected ransomware on finance laptop.",
+      "severity": 9,
+      "logged": "2026-11-27 11:00",
+      "owner": "user1",
+      "expert": "expert1"
+    },
+    {
+      "ref": "DF-0002",
+      "number": 2,
+      "client": "henry vesma",
+      "description": "Phishing email reported by staff member.",
+      "severity": 5,
+      "logged": "2026-11-27 11:00",
+      "owner": "user2",
+      "expert": "expert2"
+    },
+    {
+      "ref": "DF-0003",
+      "number": 3,
+      "client": "Mary yates",
+      "description": "Lost USB drive containing client files.",
+      "severity": 3,
+      "logged": "2026-11-27 11:00",
+      "owner": "user1",
+      "expert": ""
+    },
+    {
+      "ref": "DF-0004",
+      "number": 4,
+      "client": "Mary yates",
+      "description": "Database has been stolen",
+      "severity": 8,
+      "logged": "2026-11-27 11:55",
+      "owner": "user1",
+      "expert": ""
+    },
+    {
+      "ref": "DF-0005",
+      "number": 5,
+      "client": "Mary yates",
+      "description": "Database stolen",
+      "severity": 9,
+      "logged": "2026-12-04 11:47",
+      "owner": "user1",
+      "expert": "expert2"
+    }
+  ]
+}
