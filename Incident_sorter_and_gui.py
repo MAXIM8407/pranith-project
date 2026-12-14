@@ -362,7 +362,7 @@ class IncidentSorterApp:
         self.status.config(text="No incidents added yet.")
 
 
-# All incidents page (added on top of the code above)
+# All incidents page
 
 class AppWithAllIncidentsPage(IncidentSorterApp):
 
